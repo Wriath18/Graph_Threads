@@ -27,10 +27,10 @@ parent_dir = os.path.dirname(current_dir)
 if parent_dir not in sys.path:
     sys.path.insert(0, parent_dir)
 
-# Azure OpenAI credentials (hardcoded)
+# Azure OpenAI credentials
 AZURE_OPENAI_4_1_MODELS_KEY = os.getenv("AZURE_OPENAI_4_1_MODELS_KEY", "")
-AZURE_OPENAI_4_1_MODELS_ENDPOINT = "https://YOUR_AZURE_OPENAI_HOST/"
-AZURE_OPENAI_4_1_MODELS_VERSION = "2025-01-01-preview"
+AZURE_OPENAI_4_1_MODELS_ENDPOINT = os.getenv("AZURE_OPENAI_4_1_MODELS_ENDPOINT", "")
+AZURE_OPENAI_4_1_MODELS_VERSION = os.getenv("AZURE_OPENAI_4_1_MODELS_VERSION", "2025-01-01-preview")
 
 # Don't create client at module level - will create in functions to avoid proxy issues
 
