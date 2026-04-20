@@ -12,14 +12,11 @@ import uuid
 from datetime import datetime
 import poc_config
 
-QDRANT_URL = "https://YOUR_QDRANT_HOST"
-QDRANT_API_KEY = "YOUR_QDRANT_API_KEY"
-
-DB_HOST="YOUR_POSTGRES_HOST"
-DB_USER="YOUR_POSTGRES_USER"
-DB_PORT=5432
-DB_NAME="alerts_production"
-DB_PASSWORD="YOUR_POSTGRES_PASSWORD"
+DB_HOST = poc_config.POSTGRES_HOST
+DB_USER = poc_config.POSTGRES_USER
+DB_PORT = poc_config.POSTGRES_PORT
+DB_NAME = poc_config.POSTGRES_DB
+DB_PASSWORD = poc_config.POSTGRES_PASSWORD
 
 # Initialize clients
 cohere_client = cohere.Client(api_key=poc_config.COHERE_API_KEY)
